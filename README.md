@@ -107,3 +107,19 @@ client setup, Gemini key, and the custom domain option for `alinoordhuddi.me`.
 - [Learn With Ali](https://learnwithali.tech) — Ali Noor's learning platform.
 - [PixelTap](https://alinoordhuddi.me/pixeltap.html) — printing, branding and web development studio, Multan.
 - [Vesproux](https://vesproux.studio) — building digital products that actually ship.
+
+## Configuration
+
+Copy `.env.example` to `.env.local` and fill in the values below. See `.env.example` and [DEPLOY.md](DEPLOY.md) for details.
+
+| Variable | Required | Purpose |
+| --- | --- | --- |
+| `DATABASE_URL` | Yes | Database connection string — SQLite (`file:./dev.db`) locally; PostgreSQL in production |
+| `APP_URL` | Yes | Public URL of the app (`http://localhost:3000` locally) |
+| `JWT_SECRET` | Yes | Secret used to sign session tokens (generate with `openssl rand -base64 32`) |
+| `ENCRYPTION_KEY` | Yes | 64-hex-character key used to encrypt stored OAuth tokens (`openssl rand -hex 32`) |
+| `GEMINI_API_KEY` | Yes | Google Gemini API key from Google AI Studio; without it, chat reports that AI is not configured |
+| `GEMINI_MODEL` | No | Gemini model to use (`gemini-3.8-flash` in `.env.example`) |
+| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | Yes | Google Cloud OAuth client credentials |
+| `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM` | No | SMTP settings for sending email; if unset, magic links are printed to the server console in development |
+| `CRON_SECRET` | No | Shared secret for the scheduled task runner at `/api/tasks/run` (`openssl rand -hex 16`) |

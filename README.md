@@ -101,3 +101,9 @@ client setup, Gemini key, and the custom domain option for `alinoordhuddi.me`.
   `PRISMA_QUERY_ENGINE_BINARY`, `PRISMA_SCHEMA_ENGINE_BINARY` and
   `PRISMA_QUERY_ENGINE_LIBRARY` in `.env` (already present in the local `.env`).
   This is a sandbox-only workaround; Vercel downloads the engines normally.
+
+## Related projects
+
+- [Learn With Ali](https://learnwithali.tech) — Ali Noor's learning platform.
+- [PixelTap](https://alinoordhuddi.me/pixeltap.html) — printing, branding and web development studio, Multan.
+- [Vesproux](https://vesproux.studio) — building digital products that actually ship.
